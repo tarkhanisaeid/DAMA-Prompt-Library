@@ -1,0 +1,14 @@
+{
+  "name": "dama-prompt-library",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "npm run build && wrangler dev",
+    "db:local": "wrangler d1 migrations apply dama-prompt-library --local",
+    "test": "node --check worker.mjs && node --check build.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
