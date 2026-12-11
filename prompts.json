@@ -430,5 +430,23 @@
     "status": "draft",
     "examples": [],
     "prompt": "Create a visual metaphor for idea development about {{subject}}. Prioritize coherent progression within one composition. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-049",
+    "category": "گرافیک",
+    "title": "استوری تعاملی",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a vertical editorial background with a clear central subject and empty lower area for a poll sticker about {{subject}}. Aspect ratio: {{ratio}}. No text, logos, invented event details or watermarks. Single full-frame composition."
+  },
+  {
+    "id": "DP-050",
+    "category": "گرافیک",
+    "title": "فراخوان ثبت‌نام",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a compelling editorial campaign image with an authentic creative workspace and empty space for a call to action about {{subject}}. Aspect ratio: {{ratio}}. No text, logos, invented event details or watermarks. Single full-frame composition."
   }
 ]
