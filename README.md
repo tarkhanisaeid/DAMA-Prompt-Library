@@ -13,3 +13,7 @@ Install dependencies with npm install. Run npm test and npm run build. Create a 
 ## v0.4 production
 
 Open /production.html to select recipes, set subject, ratio and sample count, copy or export a Flow brief and CSV manifest. The static demo uses prompts.json; the Worker build uses published API or administrator token for drafts. production/FLOW-BATCH-01.txt and MANIFEST.csv contain 50 jobs and 400 planned stills (64 video keyframe studies). Filenames are manual tracking labels. Flow generation, image hosting and review are manual. In manage.html enter up to eight HTTPS image URLs in preferred order; the first is the cover and all are shown in detail. No images are generated or approved by this release.
+
+## v0.5 editorial gallery
+
+Responsive image-first grid, neutral paper background, editorial masthead, uncropped examples, keyboard focus, empty states and shareable prompt links. The wordmark and green accent are provisional, not the approved DAMA logo or palette. No sample images are fabricated. Browser and accessibility acceptance tests remain pending.
