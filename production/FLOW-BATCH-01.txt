@@ -1,0 +1,308 @@
+DAMA FLOW SAMPLE PRODUCTION
+50 jobs, 8 independent stills per job, 400 target images. Execute sequentially where supported; if limits apply resume at next missing job. No collages, no fabricated real events. Filenames are manual tracking labels. Video jobs are still keyframe studies only.
+
+JOB DP-001 — فریم سینمایی
+Create a cinematic film still about an original fictional coastal mystery film. Prioritize natural motivated lighting, coherent production design, deliberate framing. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-001_v1_EX01.png, DP-001_v1_EX02.png, DP-001_v1_EX03.png, DP-001_v1_EX04.png, DP-001_v1_EX05.png, DP-001_v1_EX06.png, DP-001_v1_EX07.png, DP-001_v1_EX08.png.
+
+---
+
+JOB DP-002 — نمای نزدیک
+Create an expressive cinematic close-up about an original fictional coastal mystery film. Prioritize subtle facial expression, shallow depth of field, realistic skin. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-002_v1_EX01.png, DP-002_v1_EX02.png, DP-002_v1_EX03.png, DP-002_v1_EX04.png, DP-002_v1_EX05.png, DP-002_v1_EX06.png, DP-002_v1_EX07.png, DP-002_v1_EX08.png.
+
+---
+
+JOB DP-003 — نمای باز
+Create an establishing wide shot about an original fictional coastal mystery film. Prioritize clear spatial geography, atmospheric perspective. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-003_v1_EX01.png, DP-003_v1_EX02.png, DP-003_v1_EX03.png, DP-003_v1_EX04.png, DP-003_v1_EX05.png, DP-003_v1_EX06.png, DP-003_v1_EX07.png, DP-003_v1_EX08.png.
+
+---
+
+JOB DP-004 — نورپردازی شب
+Create a nighttime film scene about an original fictional coastal mystery film. Prioritize motivated practical lights, controlled shadows. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-004_v1_EX01.png, DP-004_v1_EX02.png, DP-004_v1_EX03.png, DP-004_v1_EX04.png, DP-004_v1_EX05.png, DP-004_v1_EX06.png, DP-004_v1_EX07.png, DP-004_v1_EX08.png.
+
+---
+
+JOB DP-005 — پشت صحنه
+Create a fictional filmmaking behind-the-scenes scene about an original fictional coastal mystery film. Prioritize credible crew equipment and documentary framing. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-005_v1_EX01.png, DP-005_v1_EX02.png, DP-005_v1_EX03.png, DP-005_v1_EX04.png, DP-005_v1_EX05.png, DP-005_v1_EX06.png, DP-005_v1_EX07.png, DP-005_v1_EX08.png.
+
+---
+
+JOB DP-006 — استوری‌بورد
+Create a single storyboard panel about an original fictional coastal mystery film. Prioritize readable staging, monochrome pencil lines, camera clarity. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-006_v1_EX01.png, DP-006_v1_EX02.png, DP-006_v1_EX03.png, DP-006_v1_EX04.png, DP-006_v1_EX05.png, DP-006_v1_EX06.png, DP-006_v1_EX07.png, DP-006_v1_EX08.png.
+
+---
+
+JOB DP-007 — استاپ موشن
+Create a handmade stop-motion frame about a handcrafted miniature woodland adventure. Prioritize tactile miniature sets, matte clay, practical lighting. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-007_v1_EX01.png, DP-007_v1_EX02.png, DP-007_v1_EX03.png, DP-007_v1_EX04.png, DP-007_v1_EX05.png, DP-007_v1_EX06.png, DP-007_v1_EX07.png, DP-007_v1_EX08.png.
+
+---
+
+JOB DP-008 — طراحی شخصیت
+Create an original animation character about a handcrafted miniature woodland adventure. Prioritize distinct silhouette, expressive pose, coherent proportions. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-008_v1_EX01.png, DP-008_v1_EX02.png, DP-008_v1_EX03.png, DP-008_v1_EX04.png, DP-008_v1_EX05.png, DP-008_v1_EX06.png, DP-008_v1_EX07.png, DP-008_v1_EX08.png.
+
+---
+
+JOB DP-009 — محیط انیمیشن
+Create an animation environment about a handcrafted miniature woodland adventure. Prioritize layered depth, consistent art direction. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-009_v1_EX01.png, DP-009_v1_EX02.png, DP-009_v1_EX03.png, DP-009_v1_EX04.png, DP-009_v1_EX05.png, DP-009_v1_EX06.png, DP-009_v1_EX07.png, DP-009_v1_EX08.png.
+
+---
+
+JOB DP-010 — انیمیشن دوبعدی
+Create a hand-drawn animation still about a handcrafted miniature woodland adventure. Prioritize expressive linework, flat color, readable staging. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-010_v1_EX01.png, DP-010_v1_EX02.png, DP-010_v1_EX03.png, DP-010_v1_EX04.png, DP-010_v1_EX05.png, DP-010_v1_EX06.png, DP-010_v1_EX07.png, DP-010_v1_EX08.png.
+
+---
+
+JOB DP-011 — ماکت
+Create a miniature animation set about a handcrafted miniature woodland adventure. Prioritize believable physical scale, crafted textures. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-011_v1_EX01.png, DP-011_v1_EX02.png, DP-011_v1_EX03.png, DP-011_v1_EX04.png, DP-011_v1_EX05.png, DP-011_v1_EX06.png, DP-011_v1_EX07.png, DP-011_v1_EX08.png.
+
+---
+
+JOB DP-012 — کلید تصویری
+Create an animation keyframe about a handcrafted miniature woodland adventure. Prioritize strong pose, visual storytelling, coherent lighting. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-012_v1_EX01.png, DP-012_v1_EX02.png, DP-012_v1_EX03.png, DP-012_v1_EX04.png, DP-012_v1_EX05.png, DP-012_v1_EX06.png, DP-012_v1_EX07.png, DP-012_v1_EX08.png.
+
+---
+
+JOB DP-013 — محیط بازی
+Create a game environment concept about an original fantasy exploration game. Prioritize readable traversal, landmarks, coherent scale. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-013_v1_EX01.png, DP-013_v1_EX02.png, DP-013_v1_EX03.png, DP-013_v1_EX04.png, DP-013_v1_EX05.png, DP-013_v1_EX06.png, DP-013_v1_EX07.png, DP-013_v1_EX08.png.
+
+---
+
+JOB DP-014 — شخصیت بازی
+Create an original game character concept about an original fantasy exploration game. Prioritize clear silhouette, functional costume. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-014_v1_EX01.png, DP-014_v1_EX02.png, DP-014_v1_EX03.png, DP-014_v1_EX04.png, DP-014_v1_EX05.png, DP-014_v1_EX06.png, DP-014_v1_EX07.png, DP-014_v1_EX08.png.
+
+---
+
+JOB DP-015 — آیتم بازی
+Create a game item concept about an original fantasy exploration game. Prioritize recognizable shape, material clarity. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-015_v1_EX01.png, DP-015_v1_EX02.png, DP-015_v1_EX03.png, DP-015_v1_EX04.png, DP-015_v1_EX05.png, DP-015_v1_EX06.png, DP-015_v1_EX07.png, DP-015_v1_EX08.png.
+
+---
+
+JOB DP-016 — طراحی مرحله
+Create a game level concept about an original fantasy exploration game. Prioritize clear paths, visual hierarchy, gameplay readability. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-016_v1_EX01.png, DP-016_v1_EX02.png, DP-016_v1_EX03.png, DP-016_v1_EX04.png, DP-016_v1_EX05.png, DP-016_v1_EX06.png, DP-016_v1_EX07.png, DP-016_v1_EX08.png.
+
+---
+
+JOB DP-017 — آیکون بازی
+Create a game app icon about an original fantasy exploration game. Prioritize bold silhouette, simple focal point. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-017_v1_EX01.png, DP-017_v1_EX02.png, DP-017_v1_EX03.png, DP-017_v1_EX04.png, DP-017_v1_EX05.png, DP-017_v1_EX06.png, DP-017_v1_EX07.png, DP-017_v1_EX08.png.
+
+---
+
+JOB DP-018 — هنر تبلیغاتی بازی
+Create game key art about an original fantasy exploration game. Prioritize dramatic composition, distinctive world identity. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-018_v1_EX01.png, DP-018_v1_EX02.png, DP-018_v1_EX03.png, DP-018_v1_EX04.png, DP-018_v1_EX05.png, DP-018_v1_EX06.png, DP-018_v1_EX07.png, DP-018_v1_EX08.png.
+
+---
+
+JOB DP-019 — محصول
+Create an editorial product photograph about a fictional ceramic design studio. Prioritize controlled reflections, accurate materials. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-019_v1_EX01.png, DP-019_v1_EX02.png, DP-019_v1_EX03.png, DP-019_v1_EX04.png, DP-019_v1_EX05.png, DP-019_v1_EX06.png, DP-019_v1_EX07.png, DP-019_v1_EX08.png.
+
+---
+
+JOB DP-020 — پرتره
+Create an editorial portrait about a fictional ceramic design studio. Prioritize natural expression, realistic skin, simple lighting. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-020_v1_EX01.png, DP-020_v1_EX02.png, DP-020_v1_EX03.png, DP-020_v1_EX04.png, DP-020_v1_EX05.png, DP-020_v1_EX06.png, DP-020_v1_EX07.png, DP-020_v1_EX08.png.
+
+---
+
+JOB DP-021 — مستند
+Create a fictional documentary-style photograph about a fictional ceramic design studio. Prioritize observational composition, credible setting. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-021_v1_EX01.png, DP-021_v1_EX02.png, DP-021_v1_EX03.png, DP-021_v1_EX04.png, DP-021_v1_EX05.png, DP-021_v1_EX06.png, DP-021_v1_EX07.png, DP-021_v1_EX08.png.
+
+---
+
+JOB DP-022 — معماری
+Create an architectural photograph about a fictional ceramic design studio. Prioritize straight verticals, spatial clarity. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-022_v1_EX01.png, DP-022_v1_EX02.png, DP-022_v1_EX03.png, DP-022_v1_EX04.png, DP-022_v1_EX05.png, DP-022_v1_EX06.png, DP-022_v1_EX07.png, DP-022_v1_EX08.png.
+
+---
+
+JOB DP-023 — ماکرو
+Create a macro photograph about a fictional ceramic design studio. Prioritize fine textures, precise focus. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-023_v1_EX01.png, DP-023_v1_EX02.png, DP-023_v1_EX03.png, DP-023_v1_EX04.png, DP-023_v1_EX05.png, DP-023_v1_EX06.png, DP-023_v1_EX07.png, DP-023_v1_EX08.png.
+
+---
+
+JOB DP-024 — طبیعت
+Create a landscape photograph about a fictional ceramic design studio. Prioritize natural atmosphere, layered composition. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-024_v1_EX01.png, DP-024_v1_EX02.png, DP-024_v1_EX03.png, DP-024_v1_EX04.png, DP-024_v1_EX05.png, DP-024_v1_EX06.png, DP-024_v1_EX07.png, DP-024_v1_EX08.png.
+
+---
+
+JOB DP-025 — کاور مقاله
+Create editorial cover artwork about an original creative education campaign. Prioritize strong focal point, negative space for headline. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-025_v1_EX01.png, DP-025_v1_EX02.png, DP-025_v1_EX03.png, DP-025_v1_EX04.png, DP-025_v1_EX05.png, DP-025_v1_EX06.png, DP-025_v1_EX07.png, DP-025_v1_EX08.png.
+
+---
+
+JOB DP-026 — پوستر رویداد
+Create event poster background artwork about an original creative education campaign. Prioritize clear space for editable event information. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-026_v1_EX01.png, DP-026_v1_EX02.png, DP-026_v1_EX03.png, DP-026_v1_EX04.png, DP-026_v1_EX05.png, DP-026_v1_EX06.png, DP-026_v1_EX07.png, DP-026_v1_EX08.png.
+
+---
+
+JOB DP-027 — کاور آموزشی
+Create educational cover artwork about an original creative education campaign. Prioritize visual metaphor, simple hierarchy. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-027_v1_EX01.png, DP-027_v1_EX02.png, DP-027_v1_EX03.png, DP-027_v1_EX04.png, DP-027_v1_EX05.png, DP-027_v1_EX06.png, DP-027_v1_EX07.png, DP-027_v1_EX08.png.
+
+---
+
+JOB DP-028 — تصویر مفهومی
+Create a conceptual editorial illustration about an original creative education campaign. Prioritize original visual metaphor, restrained composition. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-028_v1_EX01.png, DP-028_v1_EX02.png, DP-028_v1_EX03.png, DP-028_v1_EX04.png, DP-028_v1_EX05.png, DP-028_v1_EX06.png, DP-028_v1_EX07.png, DP-028_v1_EX08.png.
+
+---
+
+JOB DP-029 — بنر وب
+Create wide website hero artwork about an original creative education campaign. Prioritize subject positioned away from text area. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-029_v1_EX01.png, DP-029_v1_EX02.png, DP-029_v1_EX03.png, DP-029_v1_EX04.png, DP-029_v1_EX05.png, DP-029_v1_EX06.png, DP-029_v1_EX07.png, DP-029_v1_EX08.png.
+
+---
+
+JOB DP-030 — کاور مصاحبه
+Create interview cover artwork about an original creative education campaign. Prioritize space for portrait and headline. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-030_v1_EX01.png, DP-030_v1_EX02.png, DP-030_v1_EX03.png, DP-030_v1_EX04.png, DP-030_v1_EX05.png, DP-030_v1_EX06.png, DP-030_v1_EX07.png, DP-030_v1_EX08.png.
+
+---
+
+JOB DP-031 — کاور مقایسه
+Create comparison cover artwork about an original creative education campaign. Prioritize two clearly distinct visual subjects. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-031_v1_EX01.png, DP-031_v1_EX02.png, DP-031_v1_EX03.png, DP-031_v1_EX04.png, DP-031_v1_EX05.png, DP-031_v1_EX06.png, DP-031_v1_EX07.png, DP-031_v1_EX08.png.
+
+---
+
+JOB DP-032 — قاب گرافیکی
+Create a flat graphic overlay concept about an original creative education campaign. Prioritize minimal vector-like shapes, open frame, no fake logo. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-032_v1_EX01.png, DP-032_v1_EX02.png, DP-032_v1_EX03.png, DP-032_v1_EX04.png, DP-032_v1_EX05.png, DP-032_v1_EX06.png, DP-032_v1_EX07.png, DP-032_v1_EX08.png.
+
+---
+
+JOB DP-033 — حرکت دوربین
+Generate still keyframe studies only; interpret motion as a visual composition.
+Create a short cinematic shot about an original cinematic scene in a coastal town. Prioritize slow controlled dolly, stable scene geometry. Maintain temporal consistency and physically coherent motion throughout. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Use one continuous shot unless otherwise specified.
+Generate 8 distinct full-frame images. Names: DP-033_v1_EX01.png, DP-033_v1_EX02.png, DP-033_v1_EX03.png, DP-033_v1_EX04.png, DP-033_v1_EX05.png, DP-033_v1_EX06.png, DP-033_v1_EX07.png, DP-033_v1_EX08.png.
+
+---
+
+JOB DP-034 — انیمیت شخصیت
+Generate still keyframe studies only; interpret motion as a visual composition.
+Create a character animation shot about an original cinematic scene in a coastal town. Prioritize whole-body movement, weight transfer, consistent anatomy. Maintain temporal consistency and physically coherent motion throughout. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Use one continuous shot unless otherwise specified.
+Generate 8 distinct full-frame images. Names: DP-034_v1_EX01.png, DP-034_v1_EX02.png, DP-034_v1_EX03.png, DP-034_v1_EX04.png, DP-034_v1_EX05.png, DP-034_v1_EX06.png, DP-034_v1_EX07.png, DP-034_v1_EX08.png.
+
+---
+
+JOB DP-035 — محصول
+Generate still keyframe studies only; interpret motion as a visual composition.
+Create a product beauty shot about an original cinematic scene in a coastal town. Prioritize controlled camera orbit, stable product geometry. Maintain temporal consistency and physically coherent motion throughout. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Use one continuous shot unless otherwise specified.
+Generate 8 distinct full-frame images. Names: DP-035_v1_EX01.png, DP-035_v1_EX02.png, DP-035_v1_EX03.png, DP-035_v1_EX04.png, DP-035_v1_EX05.png, DP-035_v1_EX06.png, DP-035_v1_EX07.png, DP-035_v1_EX08.png.
+
+---
+
+JOB DP-036 — محیط
+Generate still keyframe studies only; interpret motion as a visual composition.
+Create an atmospheric environment shot about an original cinematic scene in a coastal town. Prioritize subtle environmental motion, consistent lighting. Maintain temporal consistency and physically coherent motion throughout. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Use one continuous shot unless otherwise specified.
+Generate 8 distinct full-frame images. Names: DP-036_v1_EX01.png, DP-036_v1_EX02.png, DP-036_v1_EX03.png, DP-036_v1_EX04.png, DP-036_v1_EX05.png, DP-036_v1_EX06.png, DP-036_v1_EX07.png, DP-036_v1_EX08.png.
+
+---
+
+JOB DP-037 — استاپ موشن
+Generate still keyframe studies only; interpret motion as a visual composition.
+Create a stop-motion sequence about an original cinematic scene in a coastal town. Prioritize deliberate stepped motion, consistent miniature scale. Maintain temporal consistency and physically coherent motion throughout. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Use one continuous shot unless otherwise specified.
+Generate 8 distinct full-frame images. Names: DP-037_v1_EX01.png, DP-037_v1_EX02.png, DP-037_v1_EX03.png, DP-037_v1_EX04.png, DP-037_v1_EX05.png, DP-037_v1_EX06.png, DP-037_v1_EX07.png, DP-037_v1_EX08.png.
+
+---
+
+JOB DP-038 — ترنزیشن
+Generate still keyframe studies only; interpret motion as a visual composition.
+Create a graphic transition about an original cinematic scene in a coastal town. Prioritize clean shape movement, clear start and end frames. Maintain temporal consistency and physically coherent motion throughout. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Use one continuous shot unless otherwise specified.
+Generate 8 distinct full-frame images. Names: DP-038_v1_EX01.png, DP-038_v1_EX02.png, DP-038_v1_EX03.png, DP-038_v1_EX04.png, DP-038_v1_EX05.png, DP-038_v1_EX06.png, DP-038_v1_EX07.png, DP-038_v1_EX08.png.
+
+---
+
+JOB DP-039 — حرکت پارچه
+Generate still keyframe studies only; interpret motion as a visual composition.
+Create a fabric motion study about an original cinematic scene in a coastal town. Prioritize physically coherent folds and wind response. Maintain temporal consistency and physically coherent motion throughout. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Use one continuous shot unless otherwise specified.
+Generate 8 distinct full-frame images. Names: DP-039_v1_EX01.png, DP-039_v1_EX02.png, DP-039_v1_EX03.png, DP-039_v1_EX04.png, DP-039_v1_EX05.png, DP-039_v1_EX06.png, DP-039_v1_EX07.png, DP-039_v1_EX08.png.
+
+---
+
+JOB DP-040 — حرکت آب
+Generate still keyframe studies only; interpret motion as a visual composition.
+Create a water motion study about an original cinematic scene in a coastal town. Prioritize coherent reflections and fluid motion. Maintain temporal consistency and physically coherent motion throughout. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Use one continuous shot unless otherwise specified.
+Generate 8 distinct full-frame images. Names: DP-040_v1_EX01.png, DP-040_v1_EX02.png, DP-040_v1_EX03.png, DP-040_v1_EX04.png, DP-040_v1_EX05.png, DP-040_v1_EX06.png, DP-040_v1_EX07.png, DP-040_v1_EX08.png.
+
+---
+
+JOB DP-041 — مراحل تولید
+Create a visual explanation of a production step about a creative studio developing a visual story. Prioritize one clear action, uncluttered composition. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-041_v1_EX01.png, DP-041_v1_EX02.png, DP-041_v1_EX03.png, DP-041_v1_EX04.png, DP-041_v1_EX05.png, DP-041_v1_EX06.png, DP-041_v1_EX07.png, DP-041_v1_EX08.png.
+
+---
+
+JOB DP-042 — قبل و بعد
+Create a visual comparison concept about a creative studio developing a visual story. Prioritize consistent viewpoint and lighting. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-042_v1_EX01.png, DP-042_v1_EX02.png, DP-042_v1_EX03.png, DP-042_v1_EX04.png, DP-042_v1_EX05.png, DP-042_v1_EX06.png, DP-042_v1_EX07.png, DP-042_v1_EX08.png.
+
+---
+
+JOB DP-043 — تمرین خلاقیت
+Create a creative exercise illustration about a creative studio developing a visual story. Prioritize clear subject, approachable composition. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-043_v1_EX01.png, DP-043_v1_EX02.png, DP-043_v1_EX03.png, DP-043_v1_EX04.png, DP-043_v1_EX05.png, DP-043_v1_EX06.png, DP-043_v1_EX07.png, DP-043_v1_EX08.png.
+
+---
+
+JOB DP-044 — ابزار کار
+Create an editorial image of creative tools about a creative studio developing a visual story. Prioritize credible arrangement, no invented interface. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-044_v1_EX01.png, DP-044_v1_EX02.png, DP-044_v1_EX03.png, DP-044_v1_EX04.png, DP-044_v1_EX05.png, DP-044_v1_EX06.png, DP-044_v1_EX07.png, DP-044_v1_EX08.png.
+
+---
+
+JOB DP-045 — خطاهای رایج
+Create an educational visual metaphor for a common mistake about a creative studio developing a visual story. Prioritize clear contrast, simple staging. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-045_v1_EX01.png, DP-045_v1_EX02.png, DP-045_v1_EX03.png, DP-045_v1_EX04.png, DP-045_v1_EX05.png, DP-045_v1_EX06.png, DP-045_v1_EX07.png, DP-045_v1_EX08.png.
+
+---
+
+JOB DP-046 — فرایند طراحی
+Create a design process workspace about a creative studio developing a visual story. Prioritize credible sketches and materials. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-046_v1_EX01.png, DP-046_v1_EX02.png, DP-046_v1_EX03.png, DP-046_v1_EX04.png, DP-046_v1_EX05.png, DP-046_v1_EX06.png, DP-046_v1_EX07.png, DP-046_v1_EX08.png.
+
+---
+
+JOB DP-047 — معرفی حرفه
+Create a fictional creative professional at work about a creative studio developing a visual story. Prioritize authentic tools and setting. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-047_v1_EX01.png, DP-047_v1_EX02.png, DP-047_v1_EX03.png, DP-047_v1_EX04.png, DP-047_v1_EX05.png, DP-047_v1_EX06.png, DP-047_v1_EX07.png, DP-047_v1_EX08.png.
+
+---
+
+JOB DP-048 — ایده تا اجرا
+Create a visual metaphor for idea development about a creative studio developing a visual story. Prioritize coherent progression within one composition. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: 4:5. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage.
+Generate 8 distinct full-frame images. Names: DP-048_v1_EX01.png, DP-048_v1_EX02.png, DP-048_v1_EX03.png, DP-048_v1_EX04.png, DP-048_v1_EX05.png, DP-048_v1_EX06.png, DP-048_v1_EX07.png, DP-048_v1_EX08.png.
+
+---
+
+JOB DP-049 — استوری تعاملی
+Create a vertical editorial background with a clear central subject and empty lower area for a poll sticker about an original creative education campaign. Aspect ratio: 4:5. No text, logos, invented event details or watermarks. Single full-frame composition.
+Generate 8 distinct full-frame images. Names: DP-049_v1_EX01.png, DP-049_v1_EX02.png, DP-049_v1_EX03.png, DP-049_v1_EX04.png, DP-049_v1_EX05.png, DP-049_v1_EX06.png, DP-049_v1_EX07.png, DP-049_v1_EX08.png.
+
+---
+
+JOB DP-050 — فراخوان ثبت‌نام
+Create a compelling editorial campaign image with an authentic creative workspace and empty space for a call to action about an original creative education campaign. Aspect ratio: 4:5. No text, logos, invented event details or watermarks. Single full-frame composition.
+Generate 8 distinct full-frame images. Names: DP-050_v1_EX01.png, DP-050_v1_EX02.png, DP-050_v1_EX03.png, DP-050_v1_EX04.png, DP-050_v1_EX05.png, DP-050_v1_EX06.png, DP-050_v1_EX07.png, DP-050_v1_EX08.png.
