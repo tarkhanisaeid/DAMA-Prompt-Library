@@ -5,3 +5,5 @@ html=html.replace("ویرایشگر محلی کتابخانه","مدیریت ک�
 await writeFile("public/index.html",html);await writeFile("public/manage.html",await readFile("manage.html","utf8"));
 
 await writeFile("public/production.html",(await readFile("production.html","utf8")).replace("load(\x27./prompts.json\x27)","load(\x27/api/prompts\x27)"));
+
+for(const name of ["assets.html","asset-manage.html"])await writeFile("public/"+name,await readFile(name,"utf8"));
