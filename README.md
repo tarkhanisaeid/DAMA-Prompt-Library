@@ -9,3 +9,7 @@ Run `python3 -m http.server 8000` in the repository and open `http://localhost:8
 ## v0.3 Worker/D1
 
 Install dependencies with npm install. Run npm test and npm run build. Create a D1 database named dama-prompt-library, replace REPLACE_WITH_D1_ID in wrangler.toml, and apply migrations locally with npm run db:local. Set ADMIN_TOKEN (random at least 32 characters) in ignored .dev.vars for local testing, or Wrangler secret for production. Run npm run dev. /manage.html uses a bearer token held only in page memory. Public /api/prompts returns published entries only. All 50 seeds are drafts; public catalog is empty until reviewed examples are attached and entries published. Links use /?id=DP-001. Bale copy is manual; no webhook or bot delivery yet. Do not deploy until browser, migration, authorization and concurrency tests pass. No database or secret has been provisioned by this commit.
+
+## v0.4 production
+
+Open /production.html to select recipes, set subject, ratio and sample count, copy or export a Flow brief and CSV manifest. The static demo uses prompts.json; the Worker build uses published API or administrator token for drafts. production/FLOW-BATCH-01.txt and MANIFEST.csv contain 50 jobs and 400 planned stills (64 video keyframe studies). Filenames are manual tracking labels. Flow generation, image hosting and review are manual. In manage.html enter up to eight HTTPS image URLs in preferred order; the first is the cover and all are shown in detail. No images are generated or approved by this release.
