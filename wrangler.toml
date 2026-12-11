@@ -10,3 +10,8 @@ binding = "DB"
 database_name = "dama-prompt-library"
 database_id = "REPLACE_WITH_D1_ID"
 migrations_dir = "migrations"
+
+# Enable only after reviewing R2 billing and provisioning a bucket.
+# [[r2_buckets]]
+# binding = "IMAGES"
+# bucket_name = "dama-prompt-images"
