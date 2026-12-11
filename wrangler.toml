@@ -8,7 +8,7 @@ run_worker_first = ["/api/*"]
 [[d1_databases]]
 binding = "DB"
 database_name = "dama-prompt-library"
-database_id = "REPLACE_WITH_D1_ID"
+database_id = "ae6dffbb-4e88-48b0-8630-bd7b79c3047e"
 migrations_dir = "migrations"
 
 # Enable only after reviewing R2 billing and provisioning a bucket.
