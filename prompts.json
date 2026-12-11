@@ -1,0 +1,434 @@
+[
+  {
+    "id": "DP-001",
+    "category": "سینما",
+    "title": "فریم سینمایی",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a cinematic film still about {{subject}}. Prioritize natural motivated lighting, coherent production design, deliberate framing. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-002",
+    "category": "سینما",
+    "title": "نمای نزدیک",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create an expressive cinematic close-up about {{subject}}. Prioritize subtle facial expression, shallow depth of field, realistic skin. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-003",
+    "category": "سینما",
+    "title": "نمای باز",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create an establishing wide shot about {{subject}}. Prioritize clear spatial geography, atmospheric perspective. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-004",
+    "category": "سینما",
+    "title": "نورپردازی شب",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a nighttime film scene about {{subject}}. Prioritize motivated practical lights, controlled shadows. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-005",
+    "category": "سینما",
+    "title": "پشت صحنه",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a fictional filmmaking behind-the-scenes scene about {{subject}}. Prioritize credible crew equipment and documentary framing. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-006",
+    "category": "سینما",
+    "title": "استوری‌بورد",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a single storyboard panel about {{subject}}. Prioritize readable staging, monochrome pencil lines, camera clarity. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-007",
+    "category": "انیمیشن",
+    "title": "استاپ موشن",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a handmade stop-motion frame about {{subject}}. Prioritize tactile miniature sets, matte clay, practical lighting. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-008",
+    "category": "انیمیشن",
+    "title": "طراحی شخصیت",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create an original animation character about {{subject}}. Prioritize distinct silhouette, expressive pose, coherent proportions. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-009",
+    "category": "انیمیشن",
+    "title": "محیط انیمیشن",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create an animation environment about {{subject}}. Prioritize layered depth, consistent art direction. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-010",
+    "category": "انیمیشن",
+    "title": "انیمیشن دوبعدی",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a hand-drawn animation still about {{subject}}. Prioritize expressive linework, flat color, readable staging. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-011",
+    "category": "انیمیشن",
+    "title": "ماکت",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a miniature animation set about {{subject}}. Prioritize believable physical scale, crafted textures. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-012",
+    "category": "انیمیشن",
+    "title": "کلید تصویری",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create an animation keyframe about {{subject}}. Prioritize strong pose, visual storytelling, coherent lighting. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-013",
+    "category": "بازی",
+    "title": "محیط بازی",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a game environment concept about {{subject}}. Prioritize readable traversal, landmarks, coherent scale. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-014",
+    "category": "بازی",
+    "title": "شخصیت بازی",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create an original game character concept about {{subject}}. Prioritize clear silhouette, functional costume. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-015",
+    "category": "بازی",
+    "title": "آیتم بازی",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a game item concept about {{subject}}. Prioritize recognizable shape, material clarity. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-016",
+    "category": "بازی",
+    "title": "طراحی مرحله",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a game level concept about {{subject}}. Prioritize clear paths, visual hierarchy, gameplay readability. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-017",
+    "category": "بازی",
+    "title": "آیکون بازی",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a game app icon about {{subject}}. Prioritize bold silhouette, simple focal point. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-018",
+    "category": "بازی",
+    "title": "هنر تبلیغاتی بازی",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create game key art about {{subject}}. Prioritize dramatic composition, distinctive world identity. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-019",
+    "category": "عکاسی",
+    "title": "محصول",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create an editorial product photograph about {{subject}}. Prioritize controlled reflections, accurate materials. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-020",
+    "category": "عکاسی",
+    "title": "پرتره",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create an editorial portrait about {{subject}}. Prioritize natural expression, realistic skin, simple lighting. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-021",
+    "category": "عکاسی",
+    "title": "مستند",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a fictional documentary-style photograph about {{subject}}. Prioritize observational composition, credible setting. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-022",
+    "category": "عکاسی",
+    "title": "معماری",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create an architectural photograph about {{subject}}. Prioritize straight verticals, spatial clarity. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-023",
+    "category": "عکاسی",
+    "title": "ماکرو",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a macro photograph about {{subject}}. Prioritize fine textures, precise focus. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-024",
+    "category": "عکاسی",
+    "title": "طبیعت",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a landscape photograph about {{subject}}. Prioritize natural atmosphere, layered composition. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-025",
+    "category": "گرافیک",
+    "title": "کاور مقاله",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create editorial cover artwork about {{subject}}. Prioritize strong focal point, negative space for headline. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-026",
+    "category": "گرافیک",
+    "title": "پوستر رویداد",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create event poster background artwork about {{subject}}. Prioritize clear space for editable event information. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-027",
+    "category": "گرافیک",
+    "title": "کاور آموزشی",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create educational cover artwork about {{subject}}. Prioritize visual metaphor, simple hierarchy. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-028",
+    "category": "گرافیک",
+    "title": "تصویر مفهومی",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a conceptual editorial illustration about {{subject}}. Prioritize original visual metaphor, restrained composition. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-029",
+    "category": "گرافیک",
+    "title": "بنر وب",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create wide website hero artwork about {{subject}}. Prioritize subject positioned away from text area. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-030",
+    "category": "گرافیک",
+    "title": "کاور مصاحبه",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create interview cover artwork about {{subject}}. Prioritize space for portrait and headline. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-031",
+    "category": "گرافیک",
+    "title": "کاور مقایسه",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create comparison cover artwork about {{subject}}. Prioritize two clearly distinct visual subjects. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-032",
+    "category": "گرافیک",
+    "title": "قاب گرافیکی",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a flat graphic overlay concept about {{subject}}. Prioritize minimal vector-like shapes, open frame, no fake logo. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-033",
+    "category": "ویدیو",
+    "title": "حرکت دوربین",
+    "kind": "video",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a short cinematic shot about {{subject}}. Prioritize slow controlled dolly, stable scene geometry. Maintain temporal consistency and physically coherent motion throughout. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Use one continuous shot unless otherwise specified."
+  },
+  {
+    "id": "DP-034",
+    "category": "ویدیو",
+    "title": "انیمیت شخصیت",
+    "kind": "video",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a character animation shot about {{subject}}. Prioritize whole-body movement, weight transfer, consistent anatomy. Maintain temporal consistency and physically coherent motion throughout. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Use one continuous shot unless otherwise specified."
+  },
+  {
+    "id": "DP-035",
+    "category": "ویدیو",
+    "title": "محصول",
+    "kind": "video",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a product beauty shot about {{subject}}. Prioritize controlled camera orbit, stable product geometry. Maintain temporal consistency and physically coherent motion throughout. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Use one continuous shot unless otherwise specified."
+  },
+  {
+    "id": "DP-036",
+    "category": "ویدیو",
+    "title": "محیط",
+    "kind": "video",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create an atmospheric environment shot about {{subject}}. Prioritize subtle environmental motion, consistent lighting. Maintain temporal consistency and physically coherent motion throughout. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Use one continuous shot unless otherwise specified."
+  },
+  {
+    "id": "DP-037",
+    "category": "ویدیو",
+    "title": "استاپ موشن",
+    "kind": "video",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a stop-motion sequence about {{subject}}. Prioritize deliberate stepped motion, consistent miniature scale. Maintain temporal consistency and physically coherent motion throughout. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Use one continuous shot unless otherwise specified."
+  },
+  {
+    "id": "DP-038",
+    "category": "ویدیو",
+    "title": "ترنزیشن",
+    "kind": "video",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a graphic transition about {{subject}}. Prioritize clean shape movement, clear start and end frames. Maintain temporal consistency and physically coherent motion throughout. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Use one continuous shot unless otherwise specified."
+  },
+  {
+    "id": "DP-039",
+    "category": "ویدیو",
+    "title": "حرکت پارچه",
+    "kind": "video",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a fabric motion study about {{subject}}. Prioritize physically coherent folds and wind response. Maintain temporal consistency and physically coherent motion throughout. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Use one continuous shot unless otherwise specified."
+  },
+  {
+    "id": "DP-040",
+    "category": "ویدیو",
+    "title": "حرکت آب",
+    "kind": "video",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a water motion study about {{subject}}. Prioritize coherent reflections and fluid motion. Maintain temporal consistency and physically coherent motion throughout. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Use one continuous shot unless otherwise specified."
+  },
+  {
+    "id": "DP-041",
+    "category": "آموزشی",
+    "title": "مراحل تولید",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a visual explanation of a production step about {{subject}}. Prioritize one clear action, uncluttered composition. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-042",
+    "category": "آموزشی",
+    "title": "قبل و بعد",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a visual comparison concept about {{subject}}. Prioritize consistent viewpoint and lighting. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-043",
+    "category": "آموزشی",
+    "title": "تمرین خلاقیت",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a creative exercise illustration about {{subject}}. Prioritize clear subject, approachable composition. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-044",
+    "category": "آموزشی",
+    "title": "ابزار کار",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create an editorial image of creative tools about {{subject}}. Prioritize credible arrangement, no invented interface. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-045",
+    "category": "آموزشی",
+    "title": "خطاهای رایج",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create an educational visual metaphor for a common mistake about {{subject}}. Prioritize clear contrast, simple staging. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-046",
+    "category": "آموزشی",
+    "title": "فرایند طراحی",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a design process workspace about {{subject}}. Prioritize credible sketches and materials. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-047",
+    "category": "آموزشی",
+    "title": "معرفی حرفه",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a fictional creative professional at work about {{subject}}. Prioritize authentic tools and setting. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  },
+  {
+    "id": "DP-048",
+    "category": "آموزشی",
+    "title": "ایده تا اجرا",
+    "kind": "image",
+    "status": "draft",
+    "examples": [],
+    "prompt": "Create a visual metaphor for idea development about {{subject}}. Prioritize coherent progression within one composition. Preserve the independent artistic identity of the subject. Leave appropriate negative space for editable typography. Aspect ratio: {{ratio}}. No invented logos, watermarks or generated text. Generate a single full-frame image, not a collage."
+  }
+]
