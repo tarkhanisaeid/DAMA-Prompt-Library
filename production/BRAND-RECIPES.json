@@ -1,0 +1,457 @@
+{
+  "recipes": [
+    {
+      "id": "DAMA-ASSET-001",
+      "title": "امضای گرافیکی داماپ",
+      "category": "هویت",
+      "layout": "signature",
+      "ratio": "4:5",
+      "subject": "کشف یک نشانه هندسی کوچک",
+      "refs": "لوگوی رسمی داماپ و نمونه گرافیک مرجع",
+      "instruction": "از لوگوی واقعی تنها برای استخراج منطق فرم استفاده کن؛ نشانه را جای لوگو نگذار.",
+      "acceptance": "امضای کوچک در لبه؛ بدون اشغال سوژه.",
+      "body": "Explore one subtle flat vector-like graphic signature derived from the sweep, rhythm and negative space of the supplied official DAMAUp mark, without redrawing or modifying the mark. Create variations of a short tapered ribbon or a pair of restrained geometric strokes. Show the isolated motif on a plain neutral background, with large surrounding negative space. Keep the shape simple enough to reconstruct in a few editable vector paths. Do not invent a substitute logo. The final motif is selected once by the art director, then used unchanged across covers.",
+      "version": "01",
+      "status": "draft",
+      "phase": "A"
+    },
+    {
+      "id": "DAMA-ASSET-002",
+      "title": "خط گوشه و قاب باز",
+      "category": "هویت",
+      "layout": "corners",
+      "ratio": "4:5",
+      "subject": "قاب باز برای عکس و اثر هنری",
+      "refs": "لوگوی رسمی و نشانه منتخب پس از تأیید",
+      "instruction": "خطوط ظریف و فضای خالی؛ قاب بسته و پرزرق‌وبرق ممنوع.",
+      "acceptance": "گوشه‌ها کوتاه، بدون پوشاندن بخش مهم اثر.",
+      "body": "Explore a lightweight open-corner frame system for the approved DAMAUp visual signature. Keep the actual central content zone completely empty. Use two or three short corner segments with one small diagonal accent, not a full box or ornamental border. Demonstrate each concept as isolated flat graphic geometry on a neutral background, not a glossy mockup. Maintain optical alignment, consistent stroke weights, and editable-path construction.",
+      "version": "01",
+      "status": "draft",
+      "phase": "A"
+    },
+    {
+      "id": "DAMA-ASSET-003",
+      "title": "سطح نگه‌دارنده تیتر فارسی",
+      "category": "هویت",
+      "layout": "panel",
+      "ratio": "4:5",
+      "subject": "سطح کوچک خوانایی تیتر",
+      "refs": "رنگ و نشانه پیشنهادی؛ در مرحله بعد قالب مصوب",
+      "instruction": "اتود مستقل پنل؛ تمام نوشته‌ها بعداً در ادیتور اضافه می‌شوند.",
+      "acceptance": "سطح محدود در فضای خالی، بدون پوشاندن چهره یا اثر.",
+      "body": "Explore a restrained editorial headline support element that can be placed over a busy authentic photograph. Design a compact opaque navy rectangle, cropped edge strip or simple transparent-to-solid support field, with one tiny golden notch. Leave blank space for two lines of Persian right-aligned headline; no letters. Keep the support element removable and easy to reconstruct as an independent layer. Avoid glassmorphism, podiums, glow, metallic effects and giant panels.",
+      "version": "01",
+      "status": "draft",
+      "phase": "A"
+    },
+    {
+      "id": "DAMA-ASSET-004",
+      "title": "نوار اطلاعات و اعتبار اثر",
+      "category": "هویت",
+      "layout": "footer",
+      "ratio": "4:5",
+      "subject": "نوار اطلاعات منبع و لوگو",
+      "refs": "نشانه منتخب و لوگوی رسمی",
+      "instruction": "اطلاعات، منبع، نام اثر و لوگو در لایه قابل ویرایش؛ نه داخل خروجی Flow.",
+      "acceptance": "نوار کم‌ارتفاع و سلسله‌مراتب واضح.",
+      "body": "Explore a compact editorial information footer with a blank right-aligned metadata zone, a small reserved official-logo slot, and a thin golden divider. Show only flat blank geometry, with no actual text, numerals, invented QR codes or fake logos. Keep the footer under roughly 12% of the canvas height and leave the major content region open. It must be easy to recreate in a layered design editor.",
+      "version": "01",
+      "status": "draft",
+      "phase": "A"
+    },
+    {
+      "id": "DAMA-COVER-001",
+      "title": "کاور سینمایی",
+      "category": "صنایع خلاق",
+      "layout": "right",
+      "ratio": "4:5",
+      "subject": "معرفی یک فیلم یا تحلیل یک نمای سینمایی",
+      "refs": "فریم اصلی مجاز یا رفرنس تصویری؛ بدون آن فقط نمونه مفهومی",
+      "instruction": "اگر فریم واقعی داری، آن را همان‌طور نگه دار؛ Flow اتود چینش است.",
+      "acceptance": "حفظ نور، رنگ و هویت فیلم؛ تیتر در فضای خالی سمت راست.",
+      "body": "Design a restrained editorial cover study about the supplied cinematic still or subject. Preserve the original cinematic framing, characters, lighting, production design and color palette of the referenced work. If the supplied image is horizontal, prefer a respectful crop or letterboxed presentation rather than hallucinated outpainting. Let the image occupy most of the canvas; reserve a clean right or upper-right title zone and a small credit zone. Apply only the approved DAMA overlay if one is attached; otherwise show a blank minimal placement guide.",
+      "version": "01",
+      "status": "draft",
+      "phase": "B"
+    },
+    {
+      "id": "DAMA-COVER-002",
+      "title": "کاور انیمیشن و شخصیت",
+      "category": "صنایع خلاق",
+      "layout": "footer",
+      "ratio": "4:5",
+      "subject": "معرفی یک انیمیشن، کاراکتر یا شیت طراحی",
+      "refs": "تصویر یا طراحی اصلی با اجازه نمایش",
+      "instruction": "سبک خود اثر را حفظ کن؛ استاپ‌موشن، دو‌بعدی و سه‌بعدی نباید یکی شوند.",
+      "acceptance": "سیلوئت شخصیت خوانا؛ زمینه اصلی دست‌نخورده.",
+      "body": "Compose an editorial cover study around a supplied animation still, character sheet or artwork. Preserve its exact medium, silhouette, proportions, color relationships and material qualities: hand-crafted stop motion remains hand-crafted, 2D remains 2D, stylized 3D remains stylized. Do not render it in a generic AI style. Avoid inventing variants of copyrighted characters. Keep the artwork large and reserve a modest footer or empty edge for the editable title and credit.",
+      "version": "01",
+      "status": "draft",
+      "phase": "B"
+    },
+    {
+      "id": "DAMA-COVER-003",
+      "title": "کاور بازی و گیم‌دیزاین",
+      "category": "صنایع خلاق",
+      "layout": "right",
+      "ratio": "4:5",
+      "subject": "معرفی گیم‌پلی، مکانیک یا محیط یک بازی",
+      "refs": "اسکرین‌شات واقعی بازی یا تصویر مجاز",
+      "instruction": "اسکرین‌شات را شبیه سینمای غیرواقعی نکن؛ HUD در صورت اهمیت باقی بماند.",
+      "acceptance": "مکانیک قابل تشخیص باشد؛ نه تبلیغ بازی ساختگی.",
+      "body": "Compose a strong editorial game-design cover around a supplied actual gameplay screenshot or approved concept art. Preserve terrain, camera angle, interface where relevant, assets and distinctive art direction. Do not add fictional gameplay, characters, UI, scores or features. Favor one readable visual focus and a clean small title zone. Use the approved restrained overlay only in an empty margin or unobtrusive edge; never conceal the relevant mechanic.",
+      "version": "01",
+      "status": "draft",
+      "phase": "B"
+    },
+    {
+      "id": "DAMA-COVER-004",
+      "title": "کاور مقاله و محتوای آموزشی",
+      "category": "آموزش",
+      "layout": "panel",
+      "ratio": "4:5",
+      "subject": "تفاوت ابزار و خلاقیت",
+      "refs": "تصویر مجاز مرتبط یا یک تصویر مفهومی با برچسب",
+      "instruction": "تیتر در نرم‌افزار طراحی اضافه شود؛ تصویر توضیح‌دهنده مفهوم.",
+      "acceptance": "یک نقطه تمرکز و دو خط تیتر؛ نه مجموعه آیکون‌های هوش مصنوعی.",
+      "body": "Create an editorial cover composition for an educational idea. Choose a single meaningful visual metaphor or a supplied authentic work example; avoid stock AI imagery such as floating chips, robots, holographic dashboards or piles of generic icons. Preserve the visual personality of source artwork. Reserve a compact right-aligned headline area, ample breathing room and a small signature slot. Make the image itself teach or invite curiosity before typography is added.",
+      "version": "01",
+      "status": "draft",
+      "phase": "B"
+    },
+    {
+      "id": "DAMA-COVER-005",
+      "title": "کاور کاروسل و اسلایدهای آموزشی",
+      "category": "آموزش",
+      "layout": "panel",
+      "ratio": "4:5",
+      "subject": "از ایده تا لاگ‌لاین",
+      "refs": "نمونه واقعی مراحل یا مرجع مصور",
+      "instruction": "اول جلد؛ سپس زبان ثابت اسلایدها را در ادیتور پیاده کن.",
+      "acceptance": "تیتر متفاوت؛ جای ثابت شماره و دسته؛ عکس بزرگ.",
+      "body": "Design eight independent cover-layout studies for a five-slide educational carousel, not eight collages or complete carousels. Use a supplied relevant image or a single meaningful fictional example. Maintain one editorial grid: compact category-label slot, two-line right-aligned headline zone, artwork area and a small pagination/credit slot. Make the secondary slides easy to derive from the same editable grid. Do not write any actual text or page numbers into the artwork.",
+      "version": "01",
+      "status": "draft",
+      "phase": "B"
+    },
+    {
+      "id": "DAMA-COVER-006",
+      "title": "کاور فرایند، قبل و بعد",
+      "category": "آموزش",
+      "layout": "split",
+      "ratio": "4:5",
+      "subject": "از اسکیس تا نتیجه نهایی",
+      "refs": "دو تصویر واقعی مربوط به یک فرایند، به ترتیب صحیح",
+      "instruction": "این مقایسه را تنها با ورودی‌های واقعی انجام بده؛ جفت ساختگی ممنوع.",
+      "acceptance": "دو ناحیه هم‌اندازه و خوانا؛ تفاوت واقعی روشن.",
+      "body": "Design alternative layout studies for a genuine before/after or process comparison using the supplied two images from the same workflow. Display them in equal-size windows with aligned crops so the actual change is visible. Do not generate a simulated before or after, fake results, or modify evidence. Leave a thin divider, short empty label slots and a small reserved headline area. One study per full canvas; do not combine the eight variants into a contact sheet.",
+      "version": "01",
+      "status": "draft",
+      "phase": "B"
+    },
+    {
+      "id": "DAMA-COVER-007",
+      "title": "کاور پرامپت و ابزار خلاق",
+      "category": "آموزش",
+      "layout": "right",
+      "ratio": "4:5",
+      "subject": "آموزش نوشتن پرامپت تصویری دقیق",
+      "refs": "اسکرین‌شات یا خروجی آموزشی مجاز و بدون اطلاعات خصوصی",
+      "instruction": "رابط ابزار را جعل نکن؛ واژه‌های انگلیسی و فارسی در ادیتور وارد شوند.",
+      "acceptance": "نشانه‌های ابزار ساده؛ بدون لوگو یا متن جعلی.",
+      "body": "Compose a focused editorial cover for a practical creative tool or prompt lesson using a supplied authentic screenshot, process image or approved illustrative visual. Remove nothing that changes the meaning of the evidence; instead crop out private data before supplying it. Do not invent product interfaces, fake results, robot brains, or futuristic screens. Reserve a short headline region and an optional small image-caption slot for editable Persian and English text.",
+      "version": "01",
+      "status": "draft",
+      "phase": "B"
+    },
+    {
+      "id": "DAMA-COVER-008",
+      "title": "پوستر وبینار و ورکشاپ",
+      "category": "رویداد",
+      "layout": "right",
+      "ratio": "4:5",
+      "subject": "آینده از آن خالقان است",
+      "refs": "تصویر/طرح مرتبط؛ برای معرفی شخص یا مکان، عکس واقعی مجاز",
+      "instruction": "نام، تاریخ، ساعت، مدرس و محل فقط پس از تأیید در لایه متن اضافه شوند.",
+      "acceptance": "تیتر، نوع رویداد، زمان و CTA جای مستقل دارند.",
+      "body": "Create a clean editorial event-cover study around a single strong supplied visual or clearly illustrative concept. Separate a generous art or photo area from a restrained right-side information hierarchy: blank headline zone, short event-type label, date/time slot, and compact call-to-action slot. Preserve the artwork or photograph. Do not draw actual words, dates, speaker names, registration links, partner logos, or invented venue scenes. Avoid glowing banners, crowded icons and generic event-poster effects.",
+      "version": "01",
+      "status": "draft",
+      "phase": "B"
+    },
+    {
+      "id": "DAMA-COVER-009",
+      "title": "معرفی مدرس و سخنران",
+      "category": "رویداد",
+      "layout": "right",
+      "ratio": "4:5",
+      "subject": "معرفی سخنران یا مدرس رویداد",
+      "refs": "پرتره واقعی تأییدشده و رضایت برای انتشار",
+      "instruction": "اگر عکس واقعی آماده نیست، تولید را متوقف کن؛ چهره ساختگی نساز.",
+      "acceptance": "چهره و پوشش را تغییر نده؛ نام و تخصص در کنار عکس.",
+      "body": "Compose an editorial speaker-profile cover using the explicitly provided real authorized portrait. Preserve the person's identity, facial features, expression, apparent age, clothing and photographic lighting. Do not beautify, impersonate, create an AI replacement, or add a fictional background that implies a real venue. Prefer a natural crop with a clean title and role slot beside the subject. Do not add text; all name and credentials are verified and typeset manually.",
+      "version": "01",
+      "status": "draft",
+      "phase": "B"
+    },
+    {
+      "id": "DAMA-COVER-010",
+      "title": "گزارش رویداد و پشت صحنه",
+      "category": "رویداد",
+      "layout": "footer",
+      "ratio": "4:5",
+      "subject": "گزارش واقعی یک ورکشاپ یا پشت صحنه تیم",
+      "refs": "عکس واقعی و مجاز همان رویداد؛ خصوصاً رضایت افراد",
+      "instruction": "مستند را بازسازی نکن؛ چهره‌ها، تعداد افراد و محل تغییر نکنند.",
+      "acceptance": "عکس بیشترین سطح را داشته باشد؛ منبع و تاریخ جای مشخص.",
+      "body": "Compose a documentary editorial cover from the supplied genuine event or team photograph. Preserve the participants, their faces, seating, room, scene, colors and actual context; no invented audience, venue, people, banners, or AI re-rendering. Use only respectful crop or fit and a small independent footer strip for a verified headline, date, photographer and source. If no authorized real photograph is attached, stop and request it; do not generate evidence.",
+      "version": "01",
+      "status": "draft",
+      "phase": "B"
+    },
+    {
+      "id": "DAMA-COVER-011",
+      "title": "کاور روایت هنرجو و نمونه‌کار",
+      "category": "رویداد",
+      "layout": "footer",
+      "ratio": "4:5",
+      "subject": "معرفی یک نمونه‌کار واقعی هنرجو",
+      "refs": "نمونه‌کار واقعی، انتساب و اجازه هنرجو؛ پرتره اگر مجاز است",
+      "instruction": "ارزش اثر را نشان بده؛ داستان موفقیت، درآمد یا رضایت جعل نشود.",
+      "acceptance": "اثر خوانا و نام خالق قابل درج؛ بدون ادعای ساختگی.",
+      "body": "Compose an editorial portfolio spotlight around an authorized real student artwork or authentic work-in-progress. Let the artifact be the hero; maintain original stroke, texture, rendering style, scale and visual identity. Leave a small space for the creator credit and brief verified context. Do not invent testimonials, achievements, results, awards, or additional artwork. No artificial portrait unless explicitly fictional and separate from this factual story.",
+      "version": "01",
+      "status": "draft",
+      "phase": "B"
+    },
+    {
+      "id": "DAMA-COVER-012",
+      "title": "فراخوان ثبت‌نام و اطلاع‌رسانی",
+      "category": "رویداد",
+      "layout": "panel",
+      "ratio": "4:5",
+      "subject": "یادآوری ثبت‌نام یا فراخوان اقدام",
+      "refs": "تصویر مرتبط و اطلاعات تأییدشده از مدیر کمپین",
+      "instruction": "هیچ وعده، قیمت، زمان، ظرفیت یا تخفیف داخل Flow تولید نشود.",
+      "acceptance": "یک CTA مشخص؛ اطلاعات در لایه مجزا؛ خوانایی موبایل.",
+      "body": "Design a restrained call-to-action layout around an authentic relevant visual or a neutral illustrative image. Preserve a substantial image area, a compact headline zone, a narrow information strip and one blank high-contrast action button shape. Do not invent registration deadlines, capacity limits, discounts, prices, contact information, QR codes or actual text. Create a flexible editorial hierarchy suitable for later verified information and not a cluttered sales poster.",
+      "version": "01",
+      "status": "draft",
+      "phase": "B"
+    },
+    {
+      "id": "DAMA-COVER-013",
+      "title": "کاور استوری و ریلز",
+      "category": "توزیع",
+      "layout": "story",
+      "ratio": "9:16",
+      "subject": "معرفی یک نکته یا یادآوری رویداد",
+      "refs": "تصویر عمودی واقعی یا برش مجاز؛ نشانه مصوب",
+      "instruction": "ناحیه‌های رابط شبکه اجتماعی را خالی بگذار؛ جای متن بعداً قابل جابه‌جایی.",
+      "acceptance": "مرکز سوژه محفوظ؛ فضای بالا و پایین امن.",
+      "body": "Compose a vertical 9:16 editorial social-story or reel-cover study with a central readable visual and a small blank right-aligned headline region. Preserve the source image's distinctive style. Keep roughly the upper and lower 15% and outer 7% of the canvas clear of essential information to allow real platform UI and crop checks; do not place a logo or key subject under buttons. Apply only the approved minimal graphic signature. Do not generate subtitles or platform stickers.",
+      "version": "01",
+      "status": "draft",
+      "phase": "B"
+    },
+    {
+      "id": "DAMA-COVER-014",
+      "title": "بنر وب و هدر کمپین",
+      "category": "توزیع",
+      "layout": "web",
+      "ratio": "16:9",
+      "subject": "بنر یک رویداد یا معرفی مسیر یادگیری",
+      "refs": "تصویر/اثر مرتبط و نسبت واقعی جایگاه سایت",
+      "instruction": "تیتر و دکمه را سایت اضافه می‌کند؛ خود Flow متن ندارد.",
+      "acceptance": "فضای خالی سمت راست یا بالا؛ ترکیب قابل برش موبایل.",
+      "body": "Design a broad editorial web hero around the supplied authentic subject. Let the main visual occupy the left or center area with an unobtrusive visual anchor; reserve a spacious low-detail right-side title/CTA zone for the website's real HTML text. Do not place critical content in the topmost region if the page overlays navigation. Preserve the source art and avoid forced landscape stretching, giant artificial architecture, generated words, logos or buttons. Plan a crop-safe center so a separately composed mobile variant can retain the subject.",
+      "version": "01",
+      "status": "draft",
+      "phase": "B"
+    }
+  ],
+  "calendar": [
+    {
+      "day": "C01",
+      "date": "2026-12-12",
+      "title": "داماپ چیست",
+      "recipe": "DAMA-COVER-004"
+    },
+    {
+      "day": "C02",
+      "date": "2026-12-13",
+      "title": "چرا آینده از آن خالقان است",
+      "recipe": "DAMA-COVER-004"
+    },
+    {
+      "day": "C03",
+      "date": "2026-12-14",
+      "title": "تفاوت ابزار و خلاقیت",
+      "recipe": "DAMA-COVER-004"
+    },
+    {
+      "day": "C04",
+      "date": "2026-12-15",
+      "title": "معرفی حوزه سینما",
+      "recipe": "DAMA-COVER-001"
+    },
+    {
+      "day": "C05",
+      "date": "2026-12-16",
+      "title": "معرفی وبینار آینده خالقان",
+      "recipe": "DAMA-COVER-008"
+    },
+    {
+      "day": "C06",
+      "date": "2026-12-17",
+      "title": "یادآوری روز رویداد",
+      "recipe": "DAMA-COVER-012"
+    },
+    {
+      "day": "C07",
+      "date": "2026-12-18",
+      "title": "خلاصه نکات وبینار",
+      "recipe": "DAMA-COVER-010"
+    },
+    {
+      "day": "C08",
+      "date": "2026-12-19",
+      "title": "از ایده تا لاگ‌لاین",
+      "recipe": "DAMA-COVER-005"
+    },
+    {
+      "day": "C09",
+      "date": "2026-12-20",
+      "title": "شیت شخصیت",
+      "recipe": "DAMA-COVER-002"
+    },
+    {
+      "day": "C10",
+      "date": "2026-12-21",
+      "title": "ایده مکانیک بازی",
+      "recipe": "DAMA-COVER-003"
+    },
+    {
+      "day": "C11",
+      "date": "2026-12-22",
+      "title": "پرامپت تصویری دقیق",
+      "recipe": "DAMA-COVER-007"
+    },
+    {
+      "day": "C12",
+      "date": "2026-12-23",
+      "title": "معرفی سرفصل وبینار",
+      "recipe": "DAMA-COVER-008"
+    },
+    {
+      "day": "C13",
+      "date": "2026-12-24",
+      "title": "یادآوری روز رویداد",
+      "recipe": "DAMA-COVER-012"
+    },
+    {
+      "day": "C14",
+      "date": "2026-12-25",
+      "title": "پرسش بی‌پاسخ وبینار",
+      "recipe": "DAMA-COVER-004"
+    },
+    {
+      "day": "C15",
+      "date": "2026-12-26",
+      "title": "پشت صحنه تیم",
+      "recipe": "DAMA-COVER-010"
+    },
+    {
+      "day": "C16",
+      "date": "2026-12-27",
+      "title": "معرفی مدرس",
+      "recipe": "DAMA-COVER-009"
+    },
+    {
+      "day": "C17",
+      "date": "2026-12-28",
+      "title": "روایت تجربه هنرجو",
+      "recipe": "DAMA-COVER-011"
+    },
+    {
+      "day": "C18",
+      "date": "2026-12-29",
+      "title": "نظرسنجی حوزه محبوب",
+      "recipe": "DAMA-COVER-013"
+    },
+    {
+      "day": "C19",
+      "date": "2026-12-30",
+      "title": "پاسخ به سوال ثبت‌نام",
+      "recipe": "DAMA-COVER-012"
+    },
+    {
+      "day": "C20",
+      "date": "2026-12-31",
+      "title": "یادآوری روز رویداد",
+      "recipe": "DAMA-COVER-012"
+    },
+    {
+      "day": "C21",
+      "date": "2027-01-01",
+      "title": "خلاصه نکات وبینار",
+      "recipe": "DAMA-COVER-010"
+    },
+    {
+      "day": "C22",
+      "date": "2027-01-02",
+      "title": "راهنمای ورود به سایت",
+      "recipe": "DAMA-COVER-007"
+    },
+    {
+      "day": "C23",
+      "date": "2027-01-03",
+      "title": "راهنمای انتخاب دوره",
+      "recipe": "DAMA-COVER-004"
+    },
+    {
+      "day": "C24",
+      "date": "2027-01-04",
+      "title": "معرفی مسیر بوتکمپ",
+      "recipe": "DAMA-COVER-008"
+    },
+    {
+      "day": "C25",
+      "date": "2027-01-05",
+      "title": "مقایسه ورکشاپ و بوتکمپ",
+      "recipe": "DAMA-COVER-006"
+    },
+    {
+      "day": "C26",
+      "date": "2027-01-06",
+      "title": "معرفی سخنران",
+      "recipe": "DAMA-COVER-009"
+    },
+    {
+      "day": "C27",
+      "date": "2027-01-07",
+      "title": "یادآوری روز رویداد",
+      "recipe": "DAMA-COVER-012"
+    },
+    {
+      "day": "C28",
+      "date": "2027-01-08",
+      "title": "پرسش بی‌پاسخ وبینار",
+      "recipe": "DAMA-COVER-004"
+    },
+    {
+      "day": "C29",
+      "date": "2027-01-09",
+      "title": "راهنمای ثبت درخواست مشاوره",
+      "recipe": "DAMA-COVER-012"
+    },
+    {
+      "day": "C30",
+      "date": "2027-01-10",
+      "title": "جمع‌بندی فرصت‌های ماه",
+      "recipe": "DAMA-COVER-005"
+    }
+  ],
+  "guide": "# DAMA-CL-06 | نظام گرافیکی و بانک پرامپت اختصاصی داماپ\nوضعیت: **پیشنهاد اجرایی v0.1 — قبل از تأیید مدیر هنری.** این سند مکمل DAMA-CL-01/02 و DAMA-MKT-02/03/05 است.\n\n## ۱. اصل تعیین‌کننده\n**تصویر متعلق به اثر یا رویداد است؛ لایه گرافیک متعلق به داماپ.** فیلم سینمایی، انیمیشن استاپ‌موشن، تصویر بازی، عکس مدرس و مستند رویداد باید هویت مستقل خود را حفظ کنند. از تولید تصویر واحدِ تکرارشونده به‌عنوان پس‌زمینه تمام مطالب پرهیز شود.\n\n## ۲. هویت پیشنهادی از روی نمونه‌های قبلی\nدر نمونه‌های قبلی سرمه‌ای عمیق، طلایی گرم و سفید غالب بوده‌اند. مقادیر پیشنهادی اتود: #081B2E سرمه‌ای، #E9AF2B طلایی، #F5F2EA سفید گرم. این مقادیر **رنگ رسمی تأییدشده نیستند**؛ پس از دریافت فایل مرجع رسمی دقیق شوند. لوگوی اصلی DAMAUp و نشان گوزن بال‌دار فقط در صورت تأیید مالک و با فایل اصلی وارد شوند. لوگو از تصویر قبلی استخراج و بازطراحی نمی‌شود. نئون، نور طلایی اغراق‌شده، فلز براق، رابط ساختگی هوش مصنوعی و پس‌زمینه‌های هم‌شکل حذف شوند.\n\n### سیستم لایه‌ها\n- L0: تصویر واقعی/اثر اصلی؛ اصلاح رنگ فقط در حد نسخه اصلی مورد تأیید؛ از بازتولید در Flow خودداری.\n- L1: برش یا Fit غیرمخرب (ماسک تصویر). عکس افقی را به کشیده‌سازی یا پرکردن خیالی تبدیل نکنید.\n- L2: امضای هندسی کوچک و ثابت مصوب (قاب باز، خط یا نوار کوتاه). حداکثر دو عنصر از خانواده مشترک، نه هر بار طرح متفاوت.\n- L3: سطح خوانایی یا نوار اطلاعات فقط در صورت نیاز. تصویر حدود ۷۰–۹۰٪ کادر را داشته باشد؛ پنل تیتر در صورت نیاز حداکثر حدود ۳۰٪، با رعایت سوژه.\n- L4: تایپوگرافی قابل ویرایش راست‌به‌چپ: یک خانواده فونت فارسی دارای مجوز، تیتر حداکثر دو خط، زیرتیتر/اطلاعات کوتاه، نام و منبع اثر.\n- L5: لوگوی رسمی بدون بازطراحی؛ درج CTA و اطلاعات تأییدشده. نام/لوگوهای همکار تنها با مجوز.\n- L6: خروجی نهایی جدا از تصویر خام و فایل مادر. قالب، متن و تصویر لایه مستقل باشند.\n\n### نسبت‌ها و حاشیه امن پیشنهادی\n4:5 پست 1080×1350؛ 9:16 استوری و ریلز 1080×1920؛ 16:9 وب/کاور 1920×1080؛ 1:1 فقط برای کانال یا نیاز خاص. حاشیه پایه ۶–۸٪؛ برای استوری/ریلز بالا و پایین حدود ۱۵٪ و اطراف ۷٪ اطلاعات کلیدی نداشته باشد، سپس با پیش‌نمایش واقعی پلتفرم کنترل شود. اعداد راهنمای اولیه‌اند نه تضمین محدوده UI. در موبایل 4:5 را مستقیم به 9:16 نکشید؛ ترکیب جداگانه بسازید.\n\n## ۳. روش تولید\n### فاز A — کشف و قفل هویت\nابتدا DAMA-ASSET-001 تا 004 را با فایل رسمی لوگو و مرجع بصری در Flow اجرا کنید؛ هشت اتود مستقل برای هر دستور، مجموع ۳۲ اتود. دریافت لوگو الزامی برای استخراج امضاست. فایل SVG/AI/PSD نهایی از اتود منتخب در ابزار طراحی بازسازی شود، زیرا خروجی تصویری Flow فایل وکتور یا لایه‌باز قابل تضمین نیست. مدیر هنری یک امضا، یک پنل و یک نوار را تصویب کند؛ اتودهای دیگر آرشیو. تا قبل از تأیید، فقط آزمایشی.\n\n### فاز B — کاربرد روی تصاویر واقعی\nاز DAMA-COVER-001 تا 014 استفاده کنید؛ ۸ اتود مستقل برای هر دستور، مجموع ۱۱۲. برای هر دسته منبع مجاز ضمیمه کنید. اگر چند عکس متفاوت مرتبط دارید، از آن‌ها برای تنوع استفاده کنید؛ در صورت یک تصویر، تنوع در قاب‌بندی و موقعیت لایه‌هاست، نه تغییر هویت اثر. خروجی Flow **اتود چینش** است. برای عکس واقعی، اصل عکس را دوباره در فایل مادر قرار دهید و از اتود فقط برای ترکیب‌بندی استفاده کنید؛ خروجی بازتولیدشده AI جای عکس مستند نیست. برای محتوای مفهومیِ غیرمستند، تصویر خیالی با برچسب نمونه مفهومی قابل استفاده است. برای مدرس، هنرجو، تجربه واقعی، مقایسه واقعی و گزارش رویداد، اگر رفرنس موجود نیست فرآیند همان دستور متوقف شود.\n\n### فاز C — تولید و بازبینی\n۱. دستور را در صفحه استودیو انتخاب کنید؛ موضوع و نسبت را وارد کنید. ۲. رفرنس‌های موردنیاز را در خود Flow ضمیمه کنید؛ صفحه کتابخانه چیزی به Flow آپلود نمی‌کند. ۳. هر بار ۸ تصویر مستقل، نه کلاژ. در صورت محدودیت Flow مجموعه را در چند نوبت کامل کنید؛ سپس دستور بعدی. ۴. نام فایل DAMA-COVER-001_v01_EX01.png تا EX08 مطابق شناسه دقیق (صفحه نام‌ها را آماده می‌کند). ۵. طرح منتخب را در فایل لایه‌باز بازسازی کنید و متن واقعی، لوگو و اطلاعات را اضافه کنید. ۶. خروجی خام و فایل مادر و خروجی نهایی را جداگانه نگه دارید. ۷. ثبت در کتابخانه با منبع، نسخه، تاریخ، مجوز و وضعیت بررسی. ۸. مدیر هنری خوانایی موبایل، اعتبار اطلاعات و اصالت تصویر را تأیید کند. هیچ نمونه Flow را بدون تأیید به عنوان نمونه واقعی معرفی نکنید.\n\n## ۴. کنترل کیفیت\n- آیا منبع و حق انتشار روشن است؟ آیا چهره یا محتوای مستند دست‌کاری نشده؟\n- تصویر اصلی محور است؟ امضا ثابت، کوچک و مستقل مانده؟\n- فونت فارسی سالم و خوانا، لوگوی اصلی بدون تغییر، متن و CTA واقعی و تأییدشده‌اند؟\n- نسبت و حاشیه امن رعایت شده؟ عنوان بر چهره یا نقاط اصلی ننشسته؟\n- فایل مادر قابل ویرایش؛ خروجی‌ها مستقل؛ ۸ نمونه هدف نام‌گذاری شده؟\n- تصاویر ناهمگون با یک هویت گرافیکی قابل تشخیص‌اند یا همه شبیه یک قالب هوش مصنوعی شده‌اند؟\n\n## ۵. وضعیت و تعداد\n۱۸ دستور اختصاصی (۴ کشف هویت + ۱۴ اتود کاربردی)، ۱۴۴ خروجی هدف. در کنار بانک اولیه ۵۰ پرامپت عمومی تولید. این ۱۸ دستور **پیش‌نویس مستقل** هستند؛ به کاتالوگ منتشرشده D1 وارد نشده‌اند تا نسخه و نمونه واقعی تصویب شود. نمایش شماتیک فقط راهنمای ترکیب‌بندی است، نه خروجی Flow. \n\n## ۶. اتصال تقویم\n- C01 | داماپ چیست → DAMA-COVER-004\n- C02 | چرا آینده از آن خالقان است → DAMA-COVER-004\n- C03 | تفاوت ابزار و خلاقیت → DAMA-COVER-004\n- C04 | معرفی حوزه سینما → DAMA-COVER-001\n- C05 | معرفی وبینار آینده خالقان → DAMA-COVER-008\n- C06 | یادآوری روز رویداد → DAMA-COVER-012\n- C07 | خلاصه نکات وبینار → DAMA-COVER-010\n- C08 | از ایده تا لاگ‌لاین → DAMA-COVER-005\n- C09 | شیت شخصیت → DAMA-COVER-002\n- C10 | ایده مکانیک بازی → DAMA-COVER-003\n- C11 | پرامپت تصویری دقیق → DAMA-COVER-007\n- C12 | معرفی سرفصل وبینار → DAMA-COVER-008\n- C13 | یادآوری روز رویداد → DAMA-COVER-012\n- C14 | پرسش بی‌پاسخ وبینار → DAMA-COVER-004\n- C15 | پشت صحنه تیم → DAMA-COVER-010\n- C16 | معرفی مدرس → DAMA-COVER-009\n- C17 | روایت تجربه هنرجو → DAMA-COVER-011\n- C18 | نظرسنجی حوزه محبوب → DAMA-COVER-013\n- C19 | پاسخ به سوال ثبت‌نام → DAMA-COVER-012\n- C20 | یادآوری روز رویداد → DAMA-COVER-012\n- C21 | خلاصه نکات وبینار → DAMA-COVER-010\n- C22 | راهنمای ورود به سایت → DAMA-COVER-007\n- C23 | راهنمای انتخاب دوره → DAMA-COVER-004\n- C24 | معرفی مسیر بوتکمپ → DAMA-COVER-008\n- C25 | مقایسه ورکشاپ و بوتکمپ → DAMA-COVER-006\n- C26 | معرفی سخنران → DAMA-COVER-009\n- C27 | یادآوری روز رویداد → DAMA-COVER-012\n- C28 | پرسش بی‌پاسخ وبینار → DAMA-COVER-004\n- C29 | راهنمای ثبت درخواست مشاوره → DAMA-COVER-012\n- C30 | جمع‌بندی فرصت‌های ماه → DAMA-COVER-005\n"
+}
