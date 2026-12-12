@@ -9,3 +9,7 @@ const production=(await readFile("production.html","utf8")).replace('<script typ
 await writeFile("public/production.html",production);
 
 for(const name of ["assets.html","asset-manage.html"])await writeFile("public/"+name,await readFile(name,"utf8"));
+
+const brand=JSON.parse(await readFile("production/BRAND-RECIPES.json","utf8"));
+const studio=(await readFile("brand-studio.html","utf8")).replace('<script id="brandSeed" type="application/json"></script>','<script id="brandSeed" type="application/json">'+JSON.stringify(brand).replaceAll('<','\\u003c')+'</script>');
+await writeFile("public/brand-studio.html",studio);
