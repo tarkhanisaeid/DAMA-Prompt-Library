@@ -17,3 +17,15 @@ test("stale version rejected",async()=>assert.equal((await call("/api/admin/prom
 test("upload requires authorization",async()=>assert.equal((await call("/api/admin/images","POST",{})).status,401));
 test("unconfigured image storage fails safely",async()=>assert.equal((await call("/api/admin/images","POST",{},true)).status,503));
 test("static asset delegation",async()=>assert.equal(await (await call("/")).text(),"asset"));
+
+test("asset management rejects anonymous access",async()=>assert.equal((await call("/api/admin/assets")).status,401));
+test("public asset query enforces visibility, rights, published prompt relationship",async()=>{let sql,bindings;const e={...env,DB:{prepare(s){sql=s;return {bind(...b){bindings=b;return this},async all(){return {results:[]}}}}}};const r=await call("/api/assets?prompt_id=DP-001","GET",undefined,false,e);assert.equal(r.status,200);assert.match(sql,/visibility='public'/);assert.match(sql,/status='approved'/);assert.match(sql,/rights_status='cleared'/);assert.match(sql,/prompts.status='published'/);assert.deepEqual(bindings,["DP-001"])});
+test("asset filter rejects invalid ID",async()=>assert.equal((await call("/api/assets?prompt_id=%27")).status,400));
+test("public asset routes are read-only",async()=>assert.equal((await call("/api/assets","PUT",{})).status,405));
+test("unknown asset returns 404",async()=>assert.equal((await call("/api/assets/AL-UNKNOWN")).status,404));
+const asset={id:"AL-TEST",title:"Example",category:"example",description:"",source_url:"https://example.test/a.png",preview_url:null,provenance:"",rights_status:"unknown",visibility:"internal",status:"draft",prompt_id:null,version:0};
+test("public asset requires cleared rights and approval",async()=>assert.equal((await call("/api/admin/assets","PUT",{...asset,visibility:"public"},true)).status,400));
+test("asset rejects invalid URL",async()=>assert.equal((await call("/api/admin/assets","PUT",{...asset,source_url:"https://user:pass@example.test/x"},true)).status,400));
+test("asset linked prompt must exist",async()=>assert.equal((await call("/api/admin/assets","PUT",{...asset,prompt_id:"DP-UNKNOWN"},true)).status,400));
+test("asset version conflict rejected",async()=>assert.equal((await call("/api/admin/assets","PUT",{...asset,version:2},true)).status,409));
+test("asset create writes record and history in one batch",async()=>{let statements;const e={...env,DB:{prepare(sql){return {sql,bind(...args){this.args=args;return this},async first(){return null}}},async batch(s){statements=s;return []}}};const r=await call("/api/admin/assets","PUT",asset,true,e);assert.equal(r.status,201);assert.equal((await r.json()).version,1);assert.match(statements[0].sql,/INSERT INTO creative_assets\(/);assert.match(statements[1].sql,/INSERT INTO creative_asset_history/);});
