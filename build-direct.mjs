@@ -4,7 +4,7 @@ import "./build.mjs";
 const out=".direct-worker";
 await mkdir(out,{recursive:true});
 const pages={};
-for(const name of ["index.html","manage.html","production.html","assets.html","asset-manage.html"]){pages["/"+name]=await readFile("public/"+name,"utf8")}
+for(const name of ["index.html","manage.html","production.html","assets.html","asset-manage.html","brand-studio.html"]){pages["/"+name]=await readFile("public/"+name,"utf8")}
 pages["/"]=pages["/index.html"];
 let code=await readFile("worker.mjs","utf8");
 const marker="return env.ASSETS.fetch(req);";
