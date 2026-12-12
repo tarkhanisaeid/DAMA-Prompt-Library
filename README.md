@@ -17,3 +17,8 @@ Open /production.html to select recipes, set subject, ratio and sample count, co
 ## v0.5 editorial gallery
 
 Responsive image-first grid, neutral paper background, editorial masthead, uncropped examples, keyboard focus, empty states and shareable prompt links. The wordmark and green accent are provisional, not the approved DAMA logo or palette. No sample images are fabricated. Browser and accessibility acceptance tests remain pending.
+
+
+## Production release — 2026-12-12
+
+The live Worker is deployed at https://dama-prompt-library.tarkhani-saeid.workers.dev/. The D1 catalog has 50 draft recipes; migration 0003 adds the creative asset registry and version history. `/assets.html` shows only approved, rights-cleared public assets; `/asset-manage.html` is authenticated. Related assets are filtered by published prompt ID. The Flow workbench embeds a read-only snapshot of the 50 public-repository draft recipes for team production; it does not mark them published. The public catalog remains separate and shows only approved published prompts. No real images have been generated or approved. Set an ADMIN_TOKEN secret to enable protected editing; do not commit credentials. R2 is not provisioned; use approved HTTPS links. Direct Bale integration is disabled pending AUTONET. `npm run build:direct` prepares a deterministic multipart REST deployment using the same built HTML as Wrangler, if the usual build pipeline is unavailable.
